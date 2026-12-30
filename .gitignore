@@ -1,41 +1,19 @@
-
-# Virtual Environments
+# Virtual environments
 venv/
-.venv/
 venv311/
-env/
+.venv/
 
-# Python Cache
+# Python cache
 __pycache__/
 *.py[cod]
-*.pyo
 
-# Environment Variables and Secrets
-.env
-.env.*
-!.env.example
-
-# Jupyter Notebook
-.ipynb_checkpoints/
-
-# IDE and Editor
+# IDE
 .vscode/
-.idea/
 
-# Operating System Files
-.DS_Store
-Thumbs.db
-desktop.ini
+# Environment files
+.env
 
-# Logs
-*.log
-
-# Build Files
+# Build files
 build/
 dist/
 *.egg-info/
-
-# Testing and Coverage
-.pytest_cache/
-.coverage
-htmlcov/
