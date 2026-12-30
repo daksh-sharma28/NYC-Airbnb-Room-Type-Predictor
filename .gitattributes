@@ -1,2 +1,2 @@
-*.ipynb linguist-language=Jupyter Notebook
+*.ipynb linguist-language=Jupyter linguist-detectable=true
 Model_Pipeline.pkl linguist-detectable=false
